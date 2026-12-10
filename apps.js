@@ -7,8 +7,8 @@ window.storeApps = [
   },
   {
     name: 'Last Ball Cricket', group: 'android', category: 'Sports game', theme: 'violet', icon: 'cricket', badge: 'Featured',
-    description: 'Play offline arcade cricket with 20 international teams, five game modes, and slow-motion replays of winning shots. Requires Android 8 or later.',
-    action: 'Download APK', url: './downloads/Last-Ball-Cricket-2.0.7.apk', size: '121 KB'
+    description: 'Play offline arcade cricket with 20 international teams, five game modes, and slow-motion replays of winning shots. Requires Android 8 or later. Already installed? Update without uninstalling to keep your high score.',
+    action: 'Download APK', url: './downloads/Last-Ball-Cricket-2.0.8.apk', size: '121 KB'
   },
   {
     name: 'YouTube Premium (Unofficial)', group: 'android', category: 'Media', theme: 'pink', icon: 'play', badge: 'Fresh install',
