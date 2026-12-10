@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore web apps, Android test builds, and games made by Akash Gupta.">
+<meta name="theme-color" content="#10352b">
+<title>Akash App Store · Apps by Akash Gupta</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="apps.js"></script>
+<script defer src="store.js"></script>
+</head>
+<body>
+<a class="skip" href="#catalog">Skip to catalog</a>
+<header class="bar shell">
+<a class="brand" href="./"><img src="icon.svg" width="40" height="40" alt=""><span>Akash App Store<small>INDEPENDENT APP CATALOG</small></span></a>
+</header>
+<main class="shell">
+<section class="hero">
+<div class="intro">
+<p class="eyebrow"><span></span> MADE BY AKASH GUPTA</p>
+<h1>Find your<br>next app.</h1>
+<p class="lede">Tools for work, a cricket game for your break, and Android apps you can download and try.</p>
+<a class="hero-button" href="#catalog">Explore apps</a>
+</div>
+<div class="art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="spark"></div>
+<div class="art-tile art-work"><svg viewBox="0 0 32 32"><path d="M5 10h22v16H5zM11 10V6h10v4M5 16h22M14 16v3h4v-3"/></svg></div>
+<div class="art-tile art-check"><svg viewBox="0 0 40 40"><rect x="7" y="9" width="26" height="23" rx="4"/><path d="M14 6v7m12-7v7M7 16h26m-19 7 4 4 8-7"/></svg></div>
+<div class="art-tile art-play"><svg viewBox="0 0 32 32"><path d="M12 8v16l13-8z"/></svg></div>
+<div class="art-caption">WEB APPS <b>·</b> ANDROID <b>·</b> GAMES</div></div>
+</section>
+<section id="catalog" class="catalog" aria-labelledby="catalog-title">
+<div class="section-top"><div><p class="section-label">THE COLLECTION</p><h2 id="catalog-title">Explore the store</h2></div>
+<label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg><input type="search" id="search" aria-label="Search apps and games" placeholder="Search apps and games"></label></div>
+<div class="filter-row"><div class="filters" role="group" aria-label="Filter by category">
+<button type="button" data-filter="all" aria-pressed="true">All apps</button>
+<button type="button" data-filter="web" aria-pressed="false">Web apps</button>
+<button type="button" data-filter="android" aria-pressed="false">Android</button>
+<button type="button" data-filter="game" aria-pressed="false">Games</button>
+</div><span id="results" class="count" aria-live="polite"></span></div>
+<div id="catalog-grid" class="grid"></div>
+<p id="empty" class="empty" hidden>No apps match your search. Try another name or category.</p>
+<noscript><p>Turn on JavaScript to browse and filter the catalog.</p></noscript>
+</section>
+<aside class="note"><span class="info" aria-hidden="true">i</span><div><strong>About Android downloads</strong><p>APKs listed here are Android test builds, not Google Play releases. Use web apps in your browser. No installation needed.</p></div></aside>
+</main>
+<footer class="shell foot"><span>Built by Akash Gupta</span></footer>
+</body>
+</html>
