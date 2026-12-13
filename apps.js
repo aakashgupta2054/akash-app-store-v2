@@ -7,8 +7,13 @@ window.storeApps = [
   },
   {
     name: 'Last Ball Cricket', group: 'android', category: 'Sports game', theme: 'violet', icon: 'cricket', badge: 'Featured',
-    description: 'Play offline arcade cricket with 20 international teams, five game modes, and slow-motion replays of winning shots. Requires Android 8 or later. Already installed? Update without uninstalling to keep your high score.',
-    action: 'Download APK', url: './downloads/Last-Ball-Cricket-2.0.8.apk', size: '121 KB'
+    description: 'v2.1.3 · Play offline arcade cricket with 20 international teams, five game modes, and winning-shot replays. The original purple design is back. Requires Android 8 or later. Already installed? Update without uninstalling to keep your high score.',
+    action: 'Download APK', url: './downloads/Last-Ball-Cricket-2.1.3.apk', size: '121 KB'
+  },
+  {
+    name: 'Metro Dot Bengaluru', group: 'android', category: 'Transit', theme: 'mint', icon: 'train', badge: 'New',
+    description: 'v2.4 · Plan Bengaluru Metro journeys offline, see stations and interchanges, and follow your own ride with phone GPS. Requires Android 8 or later.',
+    action: 'Download APK', url: './downloads/Metro-Dot-Bengaluru-2.4.apk', size: '37 KB'
   },
   {
     name: 'YouTube Premium (Unofficial)', group: 'android', category: 'Media', theme: 'pink', icon: 'play', badge: 'Fresh install',

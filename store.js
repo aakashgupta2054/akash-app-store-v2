@@ -4,6 +4,7 @@ const icons = {
   briefcase: '<rect x="4" y="9" width="24" height="18" rx="4"/><path d="M11 9V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M4 16h24M13 16v3h6v-3"/>',
   cricket: '<path d="M19 7l4-4 5 5-4 4m-5-5 5 5-13 15-6-6z"/><circle cx="25" cy="24" r="3"/>',
   gamepad: '<path d="M10 10h12c3 0 5 2 6 5l2 7c.8 4-3 6-6 3l-3-3H11l-3 3c-3 3-6.8 1-6-3l2-7c1-3 3-5 6-5zM10 13v6m-3-3h6m8-1h.01m4 3h.01"/>',
+  train: '<rect x="7" y="3" width="18" height="21" rx="5"/><path d="M7 14h18M16 4v10M11 24l-3 5m13-5 3 5M11 29h10"/><circle cx="12" cy="19" r="1"/><circle cx="20" cy="19" r="1"/>',
   play: '<rect x="3" y="6" width="26" height="20" rx="6"/><path d="m13 11 8 5-8 5z"/>'
 };
 const platform = {web: 'Web app', android: 'Android APK', game: 'Browser game'};
