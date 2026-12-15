@@ -1,5 +1,6 @@
 'use strict';
 const icons = {
+  book: '<path d="M16 9c-3-3-7-4-12-3v18c5-1 9 0 12 3 3-3 7-4 12-3V6c-5-1-9 0-12 3zm0 0v18M8 11l4 1m-4 3 4 1m8-4 4-1m-4 5 4-1"/>' ,
   calendar: '<rect x="4" y="6" width="24" height="22" rx="4"/><path d="M10 3v6m12-6v6M4 13h24m-18 7 4 4 8-7"/>',
   briefcase: '<rect x="4" y="9" width="24" height="18" rx="4"/><path d="M11 9V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M4 16h24M13 16v3h6v-3"/>',
   cricket: '<path d="M19 7l4-4 5 5-4 4m-5-5 5 5-13 15-6-6z"/><circle cx="25" cy="24" r="3"/>',

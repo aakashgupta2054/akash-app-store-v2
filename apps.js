@@ -19,5 +19,17 @@ window.storeApps = [
     name: 'YouTube Premium (Unofficial)', group: 'android', category: 'Media', theme: 'pink', icon: 'play', badge: 'Fresh install',
     description: 'Unofficial Android test build; no Premium subscription included. Already installed? Uninstall the old app first. Saved settings may be lost.',
     action: 'Download APK', url: './downloads/YouTube-Web-test-87da37e.apk', size: '17.9 MB'
+  },
+  {
+    "name": "Hanuman Chalisa",
+    "group": "android",
+    "category": "Devotional",
+    "theme": "pink",
+    "icon": "book",
+    "badge": "New",
+    "description": "v1.5 · Read the complete Hanuman Chalisa offline in Devanagari and Roman script, with simple Hinglish meanings. Includes adjustable text size. Requires Android 8 or later.",
+    "action": "Download APK",
+    "url": "./downloads/Hanuman-Chalisa-1.5.apk",
+    "size": "25 KB"
   }
 ];
