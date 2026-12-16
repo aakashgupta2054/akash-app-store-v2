@@ -26,10 +26,10 @@ window.storeApps = [
     "category": "Devotional",
     "theme": "pink",
     "icon": "book",
-    "badge": "New",
-    "description": "v1.6 · Read the complete Hanuman Chalisa offline in Devanagari and Roman script, with simple Hinglish meanings. The layout adapts to phones, tablets, landscape and larger text. Requires Android 8 or later.",
+    "badge": "v1.12",
+    "description": "Read the full paath offline in Hindi and Roman script with simple Hinglish meanings. Long-press any word to select text. No audio. Supports Android 8+, phones and tablets. Installs separately from v1.6.",
     "action": "Download APK",
-    "url": "./downloads/Hanuman-Chalisa-1.6.apk",
-    "size": "29 KB"
+    "url": "./downloads/Hanuman-Chalisa-1.12.apk",
+    "size": "25 KB"
   }
 ];
